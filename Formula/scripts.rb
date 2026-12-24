@@ -4,7 +4,7 @@ class Scripts < Formula
   desc "Organizing my shell and Python helpers"
   homepage "https://github.com/omars-lab/workspace"
   # https://docs.brew.sh/Formula-Cookbook#unstable-versions-head
-  url "https://github.com/omars-lab/workspace.git", revision: "c6625fc2b192c317ed5e31be81a9be35b6e507df"
+  url "https://github.com/omars-lab/workspace.git", revision: "a3b26de05c54147f71e6d75de855e7e78c56b1ae"
   version "0.11"
   license "GPL-3.0-only"
 
@@ -46,11 +46,9 @@ class Scripts < Formula
     end
 
     bin.install Dir["scripts/*"]
-    prefix.install "functions"
     prefix.install "functions-completion"
 
     system "make", "brew-install"
-    ohai "Don't forget to recursively source files in #{prefix}/functions"
     ohai "Don't forget to recursively source files in #{prefix}/functions-completion"
   end
 

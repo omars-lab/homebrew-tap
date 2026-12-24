@@ -1,7 +1,7 @@
 class CronEvery1m < Formula
   desc "Organizing my cron jobs"
   homepage "https://github.com/omars-lab/workspace"
-  url "https://github.com/omars-lab/workspace.git", revision: "c6625fc2b192c317ed5e31be81a9be35b6e507df"
+  url "https://github.com/omars-lab/workspace.git", revision: "a3b26de05c54147f71e6d75de855e7e78c56b1ae"
   version "0.11"
   license "GPL-3.0-only"
 

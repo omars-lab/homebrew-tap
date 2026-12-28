@@ -2,15 +2,15 @@ class ClaudeCacheNudge < Formula
   desc "Mac reminder before a Claude Code session's prompt cache runs out"
   homepage "https://bytesofpurpose.com/craft/generative-ai/claude-code-techniques/a-reminder-before-the-cache-runs-out"
   # The public gist holds both files; the url pins one revision of it.
-  url "https://gist.githubusercontent.com/omars-lab/e837c737bf28718412422783f1f30812/raw/3dd597a166c57c2f0e12e35fe6a3e0bf70b8e6c5/cache-nudge.mjs"
-  version "0.1.2"
-  sha256 "128e5871b93723fa1780c7b2892c5ef0a6532962ac96be1e7a8dd04d9f25c72a"
+  url "https://gist.githubusercontent.com/omars-lab/e837c737bf28718412422783f1f30812/raw/a3218d96868457575c5cd57adfb43ae48c01fa76/cache-nudge.mjs"
+  version "0.1.3"
+  sha256 "7d4838f6561b23490541ccdd6908ecebb978a16a547ceea09b75c8ca5f5136d0"
 
   depends_on :macos
   depends_on "node"
 
   resource "applescript" do
-    url "https://gist.githubusercontent.com/omars-lab/e837c737bf28718412422783f1f30812/raw/3dd597a166c57c2f0e12e35fe6a3e0bf70b8e6c5/cache-nudge.applescript"
+    url "https://gist.githubusercontent.com/omars-lab/e837c737bf28718412422783f1f30812/raw/a3218d96868457575c5cd57adfb43ae48c01fa76/cache-nudge.applescript"
     sha256 "d33bd04228037c9a4712e7e72f0a7eca8f5d4cd5cd43c81c8666e4496968219f"
   end
 

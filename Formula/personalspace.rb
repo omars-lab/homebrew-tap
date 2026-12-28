@@ -3,7 +3,7 @@ class Personalspace < Formula
 
   desc "Organizing my personal workspace"
   homepage "https://github.com/omars-lab/workspace"
-  url "https://github.com/omars-lab/workspace.git", revision: "4fc188486bd7dff30e0b44294e6e983755333351"
+  url "https://github.com/omars-lab/workspace.git", revision: "a3b26de05c54147f71e6d75de855e7e78c56b1ae"
   version "0.1"
   license "GPL-3.0-only"
 
